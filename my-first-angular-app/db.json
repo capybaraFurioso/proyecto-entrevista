@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Teclado",
+      "price": 1500,
+      "description": "Teclado mecanico"
+    },
+    {
+      "id": "2",
+      "name": "Mouse",
+      "price": 800,
+      "description": "Mouse inalambrico"
+    },
+    {
+      "id": "3",
+      "name": "Monitor",
+      "price": 8500,
+      "description": "Monitor LED de 24 pulgadas"
+    },
+    {
+      "id": "4",
+      "name": "Laptop",
+      "price": 42000,
+      "description": "Laptop para trabajo y estudio"
+    },
+    {
+      "id": "5",
+      "name": "Audifonos",
+      "price": 2200,
+      "description": "Audifonos Bluetooth"
+    },
+    {
+      "id": "6",
+      "name": "Webcam",
+      "price": 1800,
+      "description": "Camara web HD"
+    },
+    {
+      "id": "7",
+      "name": "Impresora",
+      "price": 12500,
+      "description": "Impresora multifuncional"
+    },
+    {
+      "id": "8",
+      "name": "Memoria USB",
+      "price": 650,
+      "description": "Memoria USB de 64 GB"
+    }
+  ]
+}

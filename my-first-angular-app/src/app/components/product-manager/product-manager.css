@@ -1,0 +1,93 @@
+:host {
+  display: block;
+  padding: 32px 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: white;
+  border: 1px solid #dfe3e8;
+  border-radius: 8px;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.header p {
+  margin: 0;
+  color: #667085;
+}
+
+.filter-container {
+  margin-bottom: 20px;
+}
+
+.filter-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.filter-container input,
+.filter-container select {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 12px;
+  border: 1px solid #b8c0cc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.filter-container input:focus,
+.filter-container select:focus {
+  outline: 2px solid #2563eb;
+  border-color: transparent;
+}
+
+.results {
+  margin: 10px 0 0;
+  color: #667085;
+  font-size: 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+th {
+  background-color: #f8fafc;
+  font-size: 14px;
+}
+
+tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.error-message {
+  padding: 12px;
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-radius: 5px;
+}
+
+.empty-message {
+  padding: 24px;
+  color: #667085;
+  text-align: center;
+}

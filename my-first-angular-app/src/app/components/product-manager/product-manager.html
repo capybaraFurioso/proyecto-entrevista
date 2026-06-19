@@ -1,0 +1,39 @@
+<h1>Administración de productos</h1>
+
+@if (errorMessage) {
+  <p>{{ errorMessage }}</p>
+}
+
+<!-- Este select es el filtro que permite escoger ascendente o descendente. -->
+<div class="filter-container">
+  <label for="sortOrder">Ordenar por nombre</label>
+  <select id="sortOrder" [value]="sortOrder" (change)="setSortOrder($any($event.target).value)">
+    <option value="asc">Ascendente</option>
+    <option value="desc">Descendente</option>
+  </select>
+</div>
+
+<table border="1" cellpadding="8">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Precio</th>
+      <th>Descripción</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <!-- Aqui uso sortedProducts porque ya trae los productos ordenados por nombre. -->
+    @for (product of sortedProducts; track product.id) {
+      <tr>
+        <td>{{ product.name }}</td>
+        <td>RD$ {{ product.price }}</td>
+        <td>{{ product.description }}</td>
+      </tr>
+    } @empty {
+      <tr>
+        <td colspan="3">No hay productos disponibles.</td>
+      </tr>
+    }
+  </tbody>
+</table>
